@@ -12,7 +12,7 @@ Put the following between head and head
 <head>
   ... 
   <!-- Install Videt -->
-  <link rel="stylesheet" href="https://cdn.videt.xyz/{version}.css">
+  <link rel="stylesheet" href="https://cdn.videt.xyz/css/{version}.css">
 </head>
 ```
 > Install the {version} part with the current version or the previous version
